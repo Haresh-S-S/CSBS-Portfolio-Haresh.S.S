@@ -1,38 +1,215 @@
-.App {
+/* Global Styles */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #ffffff;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background-color: #ffffff;
+
+  /* BIG, OBVIOUS BORDERS */
+  border-top: 32px solid #0a2540;   /* dark blue */
+  border-left: 32px solid #0a2540;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 32px;
+  left: 32px;
+  width: 6px;
+  height: calc(100vh - 32px);
+  background-color: #dbe3ec;
+  z-index: 0;
+}
+
+
+.app {
+  min-height: 100vh;
+  padding: 24px;
+}
+
+
+.app {
+  scroll-snap-type: y mandatory;
+  overflow-y: scroll;
+  height: 100vh;
+}
+
+/* Full Screen Section */
+.section {
+  height: 100vh;
+  scroll-snap-align: start;
+  padding: 80px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Cover */
+.cover {
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* Headings */
+.section h1 {
+  font-size: 42px;
+  color: #0a2540; /* dark blue */
+  margin-bottom: 20px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.section h2 {
+  font-size: 28px;
+  color: #0a2540;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+/* Content */
+.content, p, li {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #243b5a; /* softer dark blue */
+  max-width: 900px;
+}
+
+ul, ol {
+  padding-left: 20px;
+}
+
+.resume-btn-wrapper {
+  margin-top: 30px;
+}
+
+.resume-btn {
+  display: inline-block;
+  padding: 12px 28px;
+  border-radius: 6px;
+  background-color: #0a2540; /* dark blue */
   color: white;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
 }
 
-.App-link {
-  color: #61dafb;
+.resume-btn:hover {
+  background-color: #163a5f;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.section-content {
+  max-width: 60%;
+  margin: 0 auto;
+}
+
+.section h1,
+.section h2,
+.section h3 {
+  text-align: center;
+}
+
+.content p {
+  text-align: center;
+}
+
+.content ul,
+.content ol {
+  margin: 0 auto;
+  padding-left: 20px;
+  text-align: left;
+  width: fit-content;
+}
+
+.resume-btn-wrapper {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.section {
+  min-height: 100vh;
+  scroll-snap-align: start;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 80px 20px;
+  box-sizing: border-box;
+}
+
+.content {
+  max-width: 900px;
+  width: 100%;
+  text-align: center;
+}
+
+.divider {
+  width: 60%;
+  height: 3px;
+  background-color: #0a2540;
+  margin: 20px auto 30px;
+  border-radius: 2px;
+}
+
+p {
+  color: #1f3b63;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+
+.button {
+  margin-top: 20px;
+  padding: 12px 28px;
+
+  background-color: #0a2540;
+  color: #ffffff;
+
+  border: none;
+  border-radius: 6px;
+
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.button:hover {
+  background-color: #143b6b;
+  transform: translateY(-2px);
+}
+
+h1, h2 {
+  color: #0a2540;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background-color: #ffffff;
+
+  border-top: 36px solid #0a2540;
+  border-left: 36px solid #0a2540;
+}
+
+.app {
+  min-height: 100vh;
+  scroll-snap-type: y mandatory;
+}
+
+/* Animation base */
+.section {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease-out;
+}
+
+/* When visible */
+.section.show {
+  opacity: 1;
+  transform: translateY(0);
 }

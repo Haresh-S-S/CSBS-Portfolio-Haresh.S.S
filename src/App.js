@@ -1,25 +1,54 @@
-import logo from './logo.svg';
-import './App.css';
+// ===============================
+// File: src/App.js
+// ===============================
+import React from "react";
+import "./App.css";
 
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+
+import CoverPage from "./CoverPage";
+import StudentDetails from "./StudentDetails";
+import TableOfContents from "./TableOfContents";
+import SelfIntroduction from "./SelfIntroduction";
+import LearningArtifacts from "./LearningArtifacts";
+import Reflections from "./Reflections";
+import FacultyFeedback from "./FacultyFeedback";
+import Certificates from "./Certificates";
+import SelfEvaluation from "./SelfEvaluation";
+import { useEffect } from "react";
+
+
+export default function App() {
+    useEffect(() => {
+  const sections = document.querySelectorAll(".section");
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("show");
+        }
+      });
+    },
+    { threshold: 0.3 }
   );
-}
 
-export default App;
+  sections.forEach((section) => observer.observe(section));
+
+  return () => observer.disconnect();
+}, []);
+
+
+return (
+<div className="app">
+<CoverPage />
+<StudentDetails />
+<TableOfContents />
+<SelfIntroduction />
+<LearningArtifacts />
+<Reflections />
+<FacultyFeedback />
+<Certificates />
+<SelfEvaluation />
+</div>
+);
+}
