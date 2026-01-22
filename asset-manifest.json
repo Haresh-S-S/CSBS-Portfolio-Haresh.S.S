@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/CSBS-Portfolio-Haresh.S.S/static/css/main.c26001aa.css",
+    "main.js": "/CSBS-Portfolio-Haresh.S.S/static/js/main.af06823a.js",
+    "static/js/453.e865429b.chunk.js": "/CSBS-Portfolio-Haresh.S.S/static/js/453.e865429b.chunk.js",
+    "index.html": "/CSBS-Portfolio-Haresh.S.S/index.html",
+    "main.c26001aa.css.map": "/CSBS-Portfolio-Haresh.S.S/static/css/main.c26001aa.css.map",
+    "main.af06823a.js.map": "/CSBS-Portfolio-Haresh.S.S/static/js/main.af06823a.js.map",
+    "453.e865429b.chunk.js.map": "/CSBS-Portfolio-Haresh.S.S/static/js/453.e865429b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c26001aa.css",
+    "static/js/main.af06823a.js"
+  ]
+}
